@@ -5,6 +5,3 @@ A small [video](https://www-zeuthen.desy.de/~friebel/gravitemp/run_lift_14_marbl
 ![lift marble run (ground plane only)](https://www-zeuthen.desy.de/~friebel/gravitemp/run_lift_0.svg)
 
 A detailed description in [german](https://github.com/wofr06/marblerun/tree/main/doc/gravi_de.pdf) and a less detailed [english](https://github.com/wofr06/marblerun/tree/main/doc/gravi_de.pdf) description of a compact notation for marble tracks is available. A quick reference card in [English](https://github.com/wofr06/marblerun/tree/main/doc/shortref.pdf) and in [German](https://github.com/wofr06/marblerun/tree/main/doc/kurzreferenz.pdf) is also included in the package. A list of [Changes](https://github.com/wofr06/marblerun/tree/main/Changes) shows the development history of this package.
-
-<video src="run_lift_14_marbles.mp4" controls
-       width="426" height="240">
