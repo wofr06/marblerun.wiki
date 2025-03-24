@@ -4,7 +4,7 @@ A small [video](https://www-zeuthen.desy.de/~friebel/gravitemp/run_lift_14_marbl
 
 A compact notation that can be written down, stored in a text file and saved in a (sqlite) database has been designed to reproduce built marble runs at a later time (among other things). A detailed description in [German](https://github.com/wofr06/marblerun/tree/main/doc/gravi_de.pdf) and an [English](https://github.com/wofr06/marblerun/tree/main/doc/gravi_de.pdf) description of this notation for marble tracks is available.
 
-From the notation saved in the database a human readable description can be generated using the program gravi contained in the perl package [Game-MarbleRun](https://github.com/wofr06/marblerun/archive/refs/tags/v1.18.tar.gz). The program can also produce simple graphics like for the lift example showing the complete animated track (stop after 9 marbles have been released) and the elements on the ground plane only (see pictures below).
+From the notation saved in the database a human readable description can be generated using the program gravi contained in the perl package [Game-MarbleRun](https://github.com/wofr06/marblerun/archive/refs/tags/v1.18.tar.gz) (release 1.18 as of March 2025). The program can also produce simple graphics like for the lift example showing the complete animated track (stop after 9 marbles have been released) and in the second picture only the elements on the ground plane have been drawn (see pictures below).
 
 ![run_lift](https://github.com/user-attachments/assets/f8080348-58e2-4fae-b5e4-ae590aca578c)
 ![run_lift_0](https://github.com/user-attachments/assets/e2730cfa-22b0-493d-bbdb-10bf6505b8d0)
